@@ -3,7 +3,7 @@ CXXFLAGS = -std=c++17 -O2 -Wall -Wextra -fdiagnostics-color=always -g
 TARGET = run.exe
 SOURCES = src/main.cpp
 LINK = -lbgi -lgdi32 -lcomdlg32 -luuid -loleaut32 -lole32
-
+# Set-Alias make mingw32-make
 # Default target
 all: $(TARGET)
 
